@@ -1,5 +1,3 @@
-"""4.1. Задача Коши для варианта 14."""
-
 from math import cos, sin, tan
 
 from ode import read_count, report, trajectory
@@ -10,7 +8,6 @@ def acceleration(x, y, z):
 
 
 def exact(x):
-    # u = y sin(x), u'' + 4u = 0. Начальные данные задаются в точке 1.
     t = 2*(x - 1)
     return (sin(1)*cos(t) + (sin(1) + cos(1))*sin(t)/2) / sin(x)
 

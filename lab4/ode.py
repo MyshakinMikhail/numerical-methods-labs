@@ -1,5 +1,3 @@
-"""Численное интегрирование системы y' = z, z' = f(x, y, z)."""
-
 import argparse
 import math
 
